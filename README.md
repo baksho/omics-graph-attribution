@@ -218,8 +218,6 @@ results/       outputs of the runs reported here
 
 ## References
 
-Entries are given as I know them; please verify volume and page numbers before citing.
-
 **Data**
 * Cancer Genome Atlas Network (2012). Comprehensive molecular portraits of human breast tumours. *Nature* 490, 61-70.
 * Hoadley, K. A. et al. (2018). Cell-of-origin patterns dominate the molecular classification of 10,000 tumors from 33 types of cancer. *Cell* 173(2), 291-304. (TCGA PanCancer Atlas)
