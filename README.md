@@ -1,4 +1,4 @@
-# omics-graph-attribution
+# Biology-informed Gene-graph GNN for Multi-Omics
 
 **Biology-informed gene-graph GNN for multi-omics, with attributions that are *measured* for stability and correctness.**
 
