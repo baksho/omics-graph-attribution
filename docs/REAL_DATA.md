@@ -1,3 +1,22 @@
+# Final real cohort used for all reported results
+
+**TCGA-BRCA PanCancer Atlas (cBioPortal datahub) + STRING v11.0.** Built by `scripts/prepare_brca_datahub.py` (raw files from the
+datahub, study `brca_tcga_pan_can_atlas_2018`) and `scripts/prepare_string.py` (STRING matrix from related-sciences/string-protein-network).
+
+| item | value |
+|---|---|
+| samples | 689 primary tumours with a PAM50 subtype and all three layers (LumA 360, LumB 136, Basal 120, Her2 42, Normal 31) |
+| layers | mRNA log2(RSEM+1), copy number log2 ratio, methylation = mean beta over promoter probes |
+| genes | 1000: measured in all layers, with >= 1 STRING edge, highest mRNA variance. No label is used |
+| graph | STRING v11.0, combined score >= 400: 3539 edges among the 1000 genes. **Reactome is not used** |
+| truth proxy | 11 PAM50 genes among the 1000 (plausibility check only) |
+| survival | overall survival, 85 events, in `survival.csv` |
+
+The sections below describe two earlier exploratory cohort builds (MOGONET release; a 981-patient mRNA + copy-number build) that used
+a Reactome co-membership graph. They are kept for provenance and are **not** part of the reported results.
+
+---
+
 # Real cohort: TCGA-BRCA (MOGONET release) + Reactome pathways
 
 **Source.** `BRCA/` folder of the public MOGONET repository (txWang/MOGONET on GitHub): 875 TCGA-BRCA samples,
