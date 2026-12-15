@@ -1,0 +1,21 @@
+comparison,a,b,metric,mean_diff,std_diff,a_wins,n
+graph vs node-shuffled graph,gnn,gnn_shuffled,auc_ens,0.027504075001406652,0.001370374960831388,3,3
+graph vs node-shuffled graph,gnn,gnn_shuffled,stab_single_kuncheva_topk,0.06011080332409972,0.005683735326505021,3,3
+graph vs node-shuffled graph,gnn,gnn_shuffled,stab_ens_kuncheva_topk,0.16491228070175434,0.12480825552163093,3,3
+graph vs node-shuffled graph,gnn,gnn_shuffled,rec_single_auprc,0.04046447831135002,0.024332365436223066,3,3
+graph vs node-shuffled graph,gnn,gnn_shuffled,rec_ens_auprc,0.05658899777399346,0.056978919390352274,3,3
+graph vs no graph,gnn,gnn_nograph,auc_ens,-0.053670144668921727,0.024182492473287458,0,3
+graph vs no graph,gnn,gnn_nograph,stab_single_kuncheva_topk,-0.04838411819021237,0.041511831105237054,0,3
+graph vs no graph,gnn,gnn_nograph,stab_ens_kuncheva_topk,-0.0859649122807018,0.06100118824811832,0,3
+graph vs no graph,gnn,gnn_nograph,rec_single_auprc,-0.04290505193163562,0.04422529055453544,1,3
+graph vs no graph,gnn,gnn_nograph,rec_ens_auprc,-0.08955661104859929,0.060769794233113676,0,3
+GNN vs linear,gnn,flat_linear,auc_ens,-0.020863243998587706,0.007141553677640068,0,3
+GNN vs linear,gnn,flat_linear,stab_single_kuncheva_topk,0.04376731301939057,0.022577451827455956,3,3
+GNN vs linear,gnn,flat_linear,stab_ens_kuncheva_topk,0.11052631578947365,0.08221315448322793,3,3
+GNN vs linear,gnn,flat_linear,rec_single_auprc,0.015678490845736692,0.025307619868196456,2,3
+GNN vs linear,gnn,flat_linear,rec_ens_auprc,-0.009269404287173008,0.05368155313506323,1,3
+gene gate + L1 vs plain GNN,gnn_gate,gnn,auc_ens,0.0283374378910168,0.009855314342716595,3,3
+gene gate + L1 vs plain GNN,gnn_gate,gnn,stab_single_kuncheva_topk,-0.013019390581717452,0.017512972762408582,1,3
+gene gate + L1 vs plain GNN,gnn_gate,gnn,stab_ens_kuncheva_topk,-0.07894736842105263,0.059312777208340155,0,3
+gene gate + L1 vs plain GNN,gnn_gate,gnn,rec_single_auprc,0.002283055340110418,0.0193702093950489,2,3
+gene gate + L1 vs plain GNN,gnn_gate,gnn,rec_ens_auprc,0.001035465633260596,0.04051144670742591,1,3

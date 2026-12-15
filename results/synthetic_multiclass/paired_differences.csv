@@ -1,0 +1,21 @@
+comparison,a,b,metric,mean_diff,std_diff,a_wins,n
+graph vs node-shuffled graph,gnn,gnn_shuffled,auc_ens,0.019693670030603877,0.008922114264899758,8,8
+graph vs node-shuffled graph,gnn,gnn_shuffled,stab_single_kuncheva_topk,0.08640350877192982,0.042019021954841106,8,8
+graph vs node-shuffled graph,gnn,gnn_shuffled,stab_ens_kuncheva_topk,0.1162280701754386,0.14373657551029773,7,8
+graph vs node-shuffled graph,gnn,gnn_shuffled,rec_single_auprc,0.04524844030093457,0.02622378441558947,8,8
+graph vs node-shuffled graph,gnn,gnn_shuffled,rec_ens_auprc,0.044386910617417605,0.04016281174017246,7,8
+graph vs no graph,gnn,gnn_nograph,auc_ens,0.021089196740418925,0.05015008279053777,5,8
+graph vs no graph,gnn,gnn_nograph,stab_single_kuncheva_topk,0.10482456140350876,0.12829742601148064,7,8
+graph vs no graph,gnn,gnn_nograph,stab_ens_kuncheva_topk,0.14473684210526316,0.24123376616651798,7,8
+graph vs no graph,gnn,gnn_nograph,rec_single_auprc,0.06601777930914053,0.07699815431582128,7,8
+graph vs no graph,gnn,gnn_nograph,rec_ens_auprc,0.07341780895806832,0.11399182096455171,6,8
+GNN vs linear,gnn,flat_linear,auc_ens,0.018392536925573313,0.036545868031791225,6,8
+GNN vs linear,gnn,flat_linear,stab_single_kuncheva_topk,0.07149122807017544,0.12140173409107508,6,8
+GNN vs linear,gnn,flat_linear,stab_ens_kuncheva_topk,0.12061403508771928,0.19387750969561704,6,8
+GNN vs linear,gnn,flat_linear,rec_single_auprc,0.061885057514525714,0.05356364359865212,7,8
+GNN vs linear,gnn,flat_linear,rec_ens_auprc,0.05968188452671374,0.07600316784833458,7,8
+GNN vs MLP,gnn,flat_mlp,auc_ens,0.0032934015774601227,0.03450228803569188,6,8
+GNN vs MLP,gnn,flat_mlp,stab_single_kuncheva_topk,-0.06973684210526315,0.14373657551029773,3,8
+GNN vs MLP,gnn,flat_mlp,stab_ens_kuncheva_topk,-0.08552631578947367,0.1628132560813209,3,8
+GNN vs MLP,gnn,flat_mlp,rec_single_auprc,-0.03411916348292892,0.050972221185536515,2,8
+GNN vs MLP,gnn,flat_mlp,rec_ens_auprc,-0.03564302929375348,0.06772618147524977,2,8

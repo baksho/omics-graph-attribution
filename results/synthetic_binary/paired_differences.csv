@@ -1,0 +1,26 @@
+comparison,a,b,metric,mean_diff,std_diff,a_wins,n
+graph vs node-shuffled graph,gnn,gnn_shuffled,auc_ens,0.02255329977909949,0.043676163151190536,21,24
+graph vs node-shuffled graph,gnn,gnn_shuffled,stab_single_kuncheva_topk,0.10891812865497076,0.10528084858547747,22,24
+graph vs node-shuffled graph,gnn,gnn_shuffled,stab_ens_kuncheva_topk,0.1257309941520468,0.15551789010030945,22,24
+graph vs node-shuffled graph,gnn,gnn_shuffled,rec_single_auprc,0.06829910952840923,0.08225707561786919,22,24
+graph vs node-shuffled graph,gnn,gnn_shuffled,rec_ens_auprc,0.06411703789869087,0.11058512912372194,19,24
+graph vs no graph,gnn,gnn_nograph,auc_ens,0.03821047781860554,0.0412482160533641,20,24
+graph vs no graph,gnn,gnn_nograph,stab_single_kuncheva_topk,0.16476608187134503,0.09579307328836895,23,24
+graph vs no graph,gnn,gnn_nograph,stab_ens_kuncheva_topk,0.2426900584795321,0.14729818044429532,23,24
+graph vs no graph,gnn,gnn_nograph,rec_single_auprc,0.09801471737644378,0.06635351751545253,22,24
+graph vs no graph,gnn,gnn_nograph,rec_ens_auprc,0.09715259607721378,0.0826880820121141,22,24
+GNN vs linear,gnn,flat_linear,auc_ens,0.023624911203148153,0.0314410759714412,21,24
+GNN vs linear,gnn,flat_linear,stab_single_kuncheva_topk,0.13947368421052633,0.09763485650119665,23,24
+GNN vs linear,gnn,flat_linear,stab_ens_kuncheva_topk,0.1995614035087719,0.12457187781618255,22,24
+GNN vs linear,gnn,flat_linear,rec_single_auprc,0.09010572025498921,0.07762418698855332,21,24
+GNN vs linear,gnn,flat_linear,rec_ens_auprc,0.08488173417501588,0.09039064250867752,20,24
+GNN vs MLP,gnn,flat_mlp,auc_ens,0.010693455579776337,0.030867733445397692,20,24
+GNN vs MLP,gnn,flat_mlp,stab_single_kuncheva_topk,-0.04649122807017544,0.08671121742250283,6,24
+GNN vs MLP,gnn,flat_mlp,stab_ens_kuncheva_topk,-0.05190058479532164,0.12334839444673065,8,24
+GNN vs MLP,gnn,flat_mlp,rec_single_auprc,-0.015408693053259445,0.06384201420625908,10,24
+GNN vs MLP,gnn,flat_mlp,rec_ens_auprc,-0.01988692112687519,0.07976076571799295,8,24
+gene gate + L1 vs plain GNN,gnn_gate,gnn,auc_ens,-0.060044876319603736,0.05360955296038766,1,24
+gene gate + L1 vs plain GNN,gnn_gate,gnn,stab_single_kuncheva_topk,-0.19546783625730993,0.0881088477193985,0,24
+gene gate + L1 vs plain GNN,gnn_gate,gnn,stab_ens_kuncheva_topk,-0.2807017543859649,0.11510092759688138,0,24
+gene gate + L1 vs plain GNN,gnn_gate,gnn,rec_single_auprc,-0.11324035689143241,0.0617775903245577,1,24
+gene gate + L1 vs plain GNN,gnn_gate,gnn,rec_ens_auprc,-0.11800234118497747,0.07059864456179717,0,24

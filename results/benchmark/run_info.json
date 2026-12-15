@@ -1,0 +1,163 @@
+{
+  "config": {
+    "dataset": {
+      "n_samples": 600,
+      "n_genes": 400,
+      "n_pathways": 20,
+      "n_omics": 3,
+      "p_in": 0.3,
+      "p_out": 0.01,
+      "graph_noise": 0.3,
+      "overlap_prob": 0.1,
+      "loading": 0.6,
+      "n_driver_pathways": 4,
+      "drivers_per_pathway": 5,
+      "effect": 2.5,
+      "noise_sd": [
+        1.0,
+        1.2,
+        1.5
+      ],
+      "omic_coef": [
+        1.0,
+        -0.6,
+        0.3
+      ],
+      "sample_offset_sd": 0.3
+    },
+    "n_datasets": 3,
+    "base_seed": 0,
+    "test_size": 0.3,
+    "n_ensembles": 5,
+    "ensemble_size": 4,
+    "top_k": 20,
+    "ig_steps": 32,
+    "methods": {
+      "flat_linear": {
+        "model": "flat_linear",
+        "graph": "observed",
+        "hidden": 16,
+        "n_layers": 2,
+        "dropout": 0.2,
+        "gate": false,
+        "train": {
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "l2": 8.0,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.0
+        }
+      },
+      "flat_mlp": {
+        "model": "flat_mlp",
+        "graph": "observed",
+        "hidden": 16,
+        "n_layers": 2,
+        "dropout": 0.2,
+        "gate": false,
+        "train": {
+          "lr": 0.0003,
+          "weight_decay": 0.0,
+          "l2": 0.1,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.0
+        }
+      },
+      "gnn_nograph": {
+        "model": "gnn",
+        "graph": "identity",
+        "hidden": 16,
+        "n_layers": 2,
+        "dropout": 0.5,
+        "gate": false,
+        "train": {
+          "lr": 0.005,
+          "weight_decay": 0.0,
+          "l2": 0.1,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.0
+        }
+      },
+      "gnn_shuffled": {
+        "model": "gnn",
+        "graph": "shuffled",
+        "hidden": 16,
+        "n_layers": 2,
+        "dropout": 0.5,
+        "gate": false,
+        "train": {
+          "lr": 0.005,
+          "weight_decay": 0.0,
+          "l2": 0.1,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.0
+        }
+      },
+      "gnn": {
+        "model": "gnn",
+        "graph": "observed",
+        "hidden": 16,
+        "n_layers": 2,
+        "dropout": 0.5,
+        "gate": false,
+        "train": {
+          "lr": 0.005,
+          "weight_decay": 0.0,
+          "l2": 0.1,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.0
+        }
+      },
+      "gnn_gate": {
+        "model": "gnn",
+        "graph": "observed",
+        "hidden": 16,
+        "n_layers": 2,
+        "dropout": 0.5,
+        "gate": true,
+        "train": {
+          "lr": 0.005,
+          "weight_decay": 0.0,
+          "l2": 0.1,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.02
+        }
+      }
+    }
+  },
+  "datasets": [
+    {
+      "dataset": 0,
+      "seed": 0,
+      "oracle_auc": 0.8900630703166935,
+      "n_edges": 1990,
+      "positive_rate": 0.46
+    },
+    {
+      "dataset": 1,
+      "seed": 1,
+      "oracle_auc": 0.8992648939601198,
+      "n_edges": 1884,
+      "positive_rate": 0.485
+    },
+    {
+      "dataset": 2,
+      "seed": 2,
+      "oracle_auc": 0.8918654651718352,
+      "n_edges": 1939,
+      "positive_rate": 0.5016666666666667
+    }
+  ]
+}

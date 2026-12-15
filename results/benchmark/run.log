@@ -1,0 +1,58 @@
+[dataset 0] oracle AUROC=0.890 edges=1990 pos_rate=0.46
+  flat_linear   auc_ens=0.769 stab_single(kuncheva)=0.093 stab_ens(kuncheva)=0.305 rec_ens_auprc=0.403 [2s]
+  flat_mlp      auc_ens=0.773 stab_single(kuncheva)=0.320 stab_ens(kuncheva)=0.626 rec_ens_auprc=0.563 [10s]
+  gnn_nograph   auc_ens=0.782 stab_single(kuncheva)=0.181 stab_ens(kuncheva)=0.468 rec_ens_auprc=0.476 [205s]
+  gnn_shuffled  auc_ens=0.719 stab_single(kuncheva)=0.107 stab_ens(kuncheva)=0.342 rec_ens_auprc=0.411 [152s]
+  gnn           auc_ens=0.746 stab_single(kuncheva)=0.162 stab_ens(kuncheva)=0.374 rec_ens_auprc=0.456 [169s]
+  gnn_gate      auc_ens=0.775 stab_single(kuncheva)=0.146 stab_ens(kuncheva)=0.363 rec_ens_auprc=0.432 [207s]
+[dataset 1] oracle AUROC=0.899 edges=1884 pos_rate=0.48
+  flat_linear   auc_ens=0.745 stab_single(kuncheva)=0.071 stab_ens(kuncheva)=0.295 rec_ens_auprc=0.238 [1s]
+  flat_mlp      auc_ens=0.755 stab_single(kuncheva)=0.283 stab_ens(kuncheva)=0.574 rec_ens_auprc=0.281 [8s]
+  gnn_nograph   auc_ens=0.762 stab_single(kuncheva)=0.140 stab_ens(kuncheva)=0.374 rec_ens_auprc=0.306 [230s]
+  gnn_shuffled  auc_ens=0.692 stab_single(kuncheva)=0.044 stab_ens(kuncheva)=0.168 rec_ens_auprc=0.185 [158s]
+  gnn           auc_ens=0.719 stab_single(kuncheva)=0.110 stab_ens(kuncheva)=0.353 rec_ens_auprc=0.191 [166s]
+  gnn_gate      auc_ens=0.737 stab_single(kuncheva)=0.081 stab_ens(kuncheva)=0.242 rec_ens_auprc=0.239 [178s]
+[dataset 2] oracle AUROC=0.892 edges=1939 pos_rate=0.50
+  flat_linear   auc_ens=0.718 stab_single(kuncheva)=0.079 stab_ens(kuncheva)=0.237 rec_ens_auprc=0.371 [2s]
+  flat_mlp      auc_ens=0.748 stab_single(kuncheva)=0.294 stab_ens(kuncheva)=0.716 rec_ens_auprc=0.492 [9s]
+  gnn_nograph   auc_ens=0.787 stab_single(kuncheva)=0.199 stab_ens(kuncheva)=0.584 rec_ens_auprc=0.471 [210s]
+  gnn_shuffled  auc_ens=0.676 stab_single(kuncheva)=0.043 stab_ens(kuncheva)=0.163 rec_ens_auprc=0.218 [170s]
+  gnn           auc_ens=0.705 stab_single(kuncheva)=0.103 stab_ens(kuncheva)=0.442 rec_ens_auprc=0.337 [174s]
+  gnn_gate      auc_ens=0.743 stab_single(kuncheva)=0.109 stab_ens(kuncheva)=0.326 rec_ens_auprc=0.315 [201s]
+
+Mean ± SD over 3 synthetic datasets.
+
+| method | AUROC single | AUROC ens. | Stab. single | Stab. ens. | Spearman ens. | AUPRC single | AUPRC ens. | Pathway AUPRC ens. |
+|---|---|---|---|---|---|---|---|---|
+| flat_linear | 0.699 ± 0.021 | 0.744 ± 0.025 | 0.081 ± 0.011 | 0.279 ± 0.037 | 0.310 ± 0.024 | 0.189 ± 0.048 | 0.337 ± 0.088 | 0.963 ± 0.027 |
+| flat_mlp | 0.741 ± 0.013 | 0.759 ± 0.013 | 0.299 ± 0.019 | 0.639 ± 0.072 | 0.698 ± 0.014 | 0.315 ± 0.083 | 0.445 ± 0.146 | 1.000 ± 0.000 |
+| gnn_nograph | 0.726 ± 0.028 | 0.777 ± 0.014 | 0.173 ± 0.030 | 0.475 ± 0.105 | 0.455 ± 0.008 | 0.248 ± 0.047 | 0.418 ± 0.096 | 1.000 ± 0.000 |
+| gnn_shuffled | 0.634 ± 0.027 | 0.696 ± 0.022 | 0.065 ± 0.037 | 0.225 ± 0.102 | 0.307 ± 0.026 | 0.164 ± 0.053 | 0.271 ± 0.122 | 0.929 ± 0.075 |
+| gnn | 0.657 ± 0.020 | 0.723 ± 0.021 | 0.125 ± 0.032 | 0.389 ± 0.047 | 0.399 ± 0.036 | 0.205 ± 0.072 | 0.328 ± 0.132 | 0.986 ± 0.025 |
+| gnn_gate | 0.681 ± 0.026 | 0.752 ± 0.021 | 0.112 ± 0.032 | 0.311 ± 0.062 | 0.374 ± 0.043 | 0.207 ± 0.053 | 0.329 ± 0.097 | 0.993 ± 0.013 |
+
+Paired differences (a - b), mean ± SD over datasets, and number of datasets where a > b:
+
+| comparison | metric | a - b | a wins |
+|---|---|---|---|
+| graph vs node-shuffled graph | auc_ens | 0.028 ± 0.001 | 3/3 |
+| graph vs node-shuffled graph | stab_single_kuncheva_topk | 0.060 ± 0.006 | 3/3 |
+| graph vs node-shuffled graph | stab_ens_kuncheva_topk | 0.165 ± 0.125 | 3/3 |
+| graph vs node-shuffled graph | rec_single_auprc | 0.040 ± 0.024 | 3/3 |
+| graph vs node-shuffled graph | rec_ens_auprc | 0.057 ± 0.057 | 3/3 |
+| graph vs no graph | auc_ens | -0.054 ± 0.024 | 0/3 |
+| graph vs no graph | stab_single_kuncheva_topk | -0.048 ± 0.042 | 0/3 |
+| graph vs no graph | stab_ens_kuncheva_topk | -0.086 ± 0.061 | 0/3 |
+| graph vs no graph | rec_single_auprc | -0.043 ± 0.044 | 1/3 |
+| graph vs no graph | rec_ens_auprc | -0.090 ± 0.061 | 0/3 |
+| GNN vs linear | auc_ens | -0.021 ± 0.007 | 0/3 |
+| GNN vs linear | stab_single_kuncheva_topk | 0.044 ± 0.023 | 3/3 |
+| GNN vs linear | stab_ens_kuncheva_topk | 0.111 ± 0.082 | 3/3 |
+| GNN vs linear | rec_single_auprc | 0.016 ± 0.025 | 2/3 |
+| GNN vs linear | rec_ens_auprc | -0.009 ± 0.054 | 1/3 |
+| gene gate + L1 vs plain GNN | auc_ens | 0.028 ± 0.010 | 3/3 |
+| gene gate + L1 vs plain GNN | stab_single_kuncheva_topk | -0.013 ± 0.018 | 1/3 |
+| gene gate + L1 vs plain GNN | stab_ens_kuncheva_topk | -0.079 ± 0.059 | 0/3 |
+| gene gate + L1 vs plain GNN | rec_single_auprc | 0.002 ± 0.019 | 2/3 |
+| gene gate + L1 vs plain GNN | rec_ens_auprc | 0.001 ± 0.041 | 1/3 |
+

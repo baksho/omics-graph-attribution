@@ -1,0 +1,353 @@
+{
+  "config": {
+    "dataset": {
+      "n_samples": 600,
+      "n_genes": 400,
+      "n_pathways": 20,
+      "n_omics": 3,
+      "p_in": 0.3,
+      "p_out": 0.01,
+      "graph_noise": 0.3,
+      "overlap_prob": 0.1,
+      "loading": 0.6,
+      "n_driver_pathways": 6,
+      "drivers_per_pathway": 5,
+      "effect": 2.5,
+      "noise_sd": [
+        1.0,
+        1.2,
+        1.5
+      ],
+      "omic_coef": [
+        1.0,
+        -0.6,
+        0.3
+      ],
+      "sample_offset_sd": 0.3,
+      "n_classes": 3
+    },
+    "n_datasets": 8,
+    "base_seed": 0,
+    "test_size": 0.3,
+    "n_ensembles": 3,
+    "ensemble_size": 2,
+    "top_k": 20,
+    "ig_steps": 32,
+    "shift_strengths": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "methods": {
+      "flat_linear": {
+        "model": "flat_linear",
+        "graph": "observed",
+        "hidden": 16,
+        "n_layers": 2,
+        "dropout": 0.2,
+        "gate": false,
+        "train": {
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "l2": 8.0,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.0
+        }
+      },
+      "flat_mlp": {
+        "model": "flat_mlp",
+        "graph": "observed",
+        "hidden": 64,
+        "n_layers": 2,
+        "dropout": 0.2,
+        "gate": false,
+        "train": {
+          "lr": 0.0003,
+          "weight_decay": 0.0,
+          "l2": 0.1,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.0
+        }
+      },
+      "gnn_nograph": {
+        "model": "gnn",
+        "graph": "identity",
+        "hidden": 16,
+        "n_layers": 2,
+        "dropout": 0.5,
+        "gate": false,
+        "train": {
+          "lr": 0.005,
+          "weight_decay": 0.0,
+          "l2": 0.1,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.0
+        }
+      },
+      "gnn_shuffled": {
+        "model": "gnn",
+        "graph": "shuffled",
+        "hidden": 16,
+        "n_layers": 2,
+        "dropout": 0.5,
+        "gate": false,
+        "train": {
+          "lr": 0.005,
+          "weight_decay": 0.0,
+          "l2": 0.1,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.0
+        }
+      },
+      "gnn": {
+        "model": "gnn",
+        "graph": "observed",
+        "hidden": 16,
+        "n_layers": 2,
+        "dropout": 0.5,
+        "gate": false,
+        "train": {
+          "lr": 0.005,
+          "weight_decay": 0.0,
+          "l2": 0.1,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.0
+        }
+      },
+      "gnn_gate": {
+        "model": "gnn",
+        "graph": "observed",
+        "hidden": 16,
+        "n_layers": 2,
+        "dropout": 0.5,
+        "gate": true,
+        "train": {
+          "lr": 0.005,
+          "weight_decay": 0.0,
+          "l2": 0.1,
+          "max_epochs": 300,
+          "patience": 25,
+          "gate_lr_mult": 20.0,
+          "l1_gate": 0.02
+        }
+      }
+    }
+  },
+  "datasets": [
+    {
+      "dataset": 0,
+      "seed": 0,
+      "oracle_auc": 0.9359932746047562,
+      "n_edges": 1853,
+      "positive_rate": 1.0016666666666667
+    },
+    {
+      "dataset": 1,
+      "seed": 1,
+      "oracle_auc": 0.938180435736332,
+      "n_edges": 1908,
+      "positive_rate": 1.0333333333333334
+    },
+    {
+      "dataset": 2,
+      "seed": 2,
+      "oracle_auc": 0.9276243891787562,
+      "n_edges": 1888,
+      "positive_rate": 0.9933333333333333
+    },
+    {
+      "dataset": 3,
+      "seed": 3,
+      "oracle_auc": 0.9106082157211471,
+      "n_edges": 1931,
+      "positive_rate": 0.9933333333333333
+    },
+    {
+      "dataset": 4,
+      "seed": 4,
+      "oracle_auc": 0.9236577433997503,
+      "n_edges": 1960,
+      "positive_rate": 1.0116666666666667
+    },
+    {
+      "dataset": 5,
+      "seed": 5,
+      "oracle_auc": 0.9152539671100671,
+      "n_edges": 1921,
+      "positive_rate": 0.9533333333333334
+    },
+    {
+      "dataset": 6,
+      "seed": 6,
+      "oracle_auc": 0.9146135745097519,
+      "n_edges": 1966,
+      "positive_rate": 1.02
+    },
+    {
+      "dataset": 7,
+      "seed": 7,
+      "oracle_auc": 0.9266677797163014,
+      "n_edges": 1987,
+      "positive_rate": 0.995
+    }
+  ],
+  "tuning_grids": {
+    "flat_linear": [
+      {
+        "l2": 2.0
+      },
+      {
+        "l2": 4.0
+      },
+      {
+        "l2": 8.0
+      },
+      {
+        "l2": 16.0
+      },
+      {
+        "l2": 32.0
+      }
+    ],
+    "flat_mlp": [
+      {
+        "hidden": 128,
+        "dropout": 0.1,
+        "l2": 0.03,
+        "lr": 0.001
+      },
+      {
+        "hidden": 64,
+        "dropout": 0.2,
+        "l2": 0.03,
+        "lr": 0.0003
+      },
+      {
+        "hidden": 64,
+        "dropout": 0.2,
+        "l2": 0.1,
+        "lr": 0.0003
+      },
+      {
+        "hidden": 64,
+        "dropout": 0.5,
+        "l2": 0.3,
+        "lr": 0.0003
+      },
+      {
+        "hidden": 32,
+        "dropout": 0.5,
+        "l2": 0.3,
+        "lr": 0.0003
+      }
+    ],
+    "gnn_nograph": [
+      {
+        "hidden": 32,
+        "dropout": 0.2,
+        "l2": 0.03,
+        "lr": 0.005
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.5,
+        "l2": 0.03,
+        "lr": 0.005
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.5,
+        "l2": 0.1,
+        "lr": 0.005
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.5,
+        "l2": 0.3,
+        "lr": 0.005
+      },
+      {
+        "hidden": 8,
+        "dropout": 0.5,
+        "l2": 0.3,
+        "lr": 0.002
+      }
+    ],
+    "gnn_shuffled": [
+      {
+        "hidden": 32,
+        "dropout": 0.2,
+        "l2": 0.03,
+        "lr": 0.005
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.5,
+        "l2": 0.03,
+        "lr": 0.005
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.5,
+        "l2": 0.1,
+        "lr": 0.005
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.5,
+        "l2": 0.3,
+        "lr": 0.005
+      },
+      {
+        "hidden": 8,
+        "dropout": 0.5,
+        "l2": 0.3,
+        "lr": 0.002
+      }
+    ],
+    "gnn": [
+      {
+        "hidden": 32,
+        "dropout": 0.2,
+        "l2": 0.03,
+        "lr": 0.005
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.5,
+        "l2": 0.03,
+        "lr": 0.005
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.5,
+        "l2": 0.1,
+        "lr": 0.005
+      },
+      {
+        "hidden": 16,
+        "dropout": 0.5,
+        "l2": 0.3,
+        "lr": 0.005
+      },
+      {
+        "hidden": 8,
+        "dropout": 0.5,
+        "l2": 0.3,
+        "lr": 0.002
+      }
+    ]
+  },
+  "tune_folds": 3,
+  "tune_seeds": 1
+}

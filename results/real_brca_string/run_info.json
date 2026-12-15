@@ -1,0 +1,43 @@
+{
+  "args": {
+    "data_dir": "data/brca_3omics",
+    "graph": "ppi",
+    "string_edges": "data/string/string_v11_edges_ge400.csv.gz",
+    "gmt": "data/brca_cbio/reactome.gmt",
+    "no_tune": false,
+    "out": "results/real_brca_string",
+    "splits": 10,
+    "ensembles": 3,
+    "members": 2,
+    "methods": [
+      "flat_linear",
+      "flat_mlp",
+      "gnn_nograph",
+      "gnn_shuffled",
+      "gnn"
+    ],
+    "threads": 1,
+    "time_budget": null
+  },
+  "report": {
+    "n_samples": 689,
+    "n_genes_shared": 1000,
+    "n_genes_after_missing_filter": 1000,
+    "absent_fraction": {
+      "mrna": 0.0,
+      "cna": 0.0,
+      "methylation": 0.0
+    },
+    "n_genes_final": 1000,
+    "classes": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "n_edges": 3539,
+    "n_isolated_genes": 97,
+    "n_proxy_genes_in_cohort": 11
+  }
+}
