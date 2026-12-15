@@ -215,6 +215,11 @@ results/       outputs of the runs reported here
 3. **Larger sweep and ensemble-size studies.** The graph-noise sweep and the ensemble-size curve use 4 synthetic datasets with
    fixed hyper-parameters. Next: 24 datasets, re-tuning in every cell, more noise levels (up to a fully random graph),
    ensembles of up to 16 members, and confidence intervals on the curves.
+4. **Reactome pathway graph.** The real cohort was run only with the STRING graph. The code already supports a Reactome
+   co-membership graph (`--graph pathway --gmt reactome.gmt`) but it has not been run on the final cohort.
+   Next: repeat the 10-split benchmark with a Reactome graph on the same genes, with its own node-shuffled and no-graph controls,
+   and compare it with STRING. Pathway-level importance can also be reported for the first time. A rule is needed for genes
+   that lie in no Reactome pathway, since gene selection was based on STRING coverage.
 
 ## References
 
